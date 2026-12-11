@@ -1,0 +1,5 @@
+{    "code-runner.executorMap": {
+    "c": "cd $dir && gcc $fileName -o $fileNameWithoutExt -lraylib -lopengl32 -lgdi32 -lwinmm -lws2_32 && .\\$fileNameWithoutExt",
+    "cpp": "cd $dir && g++ (Get-ChildItem -Recurse -Filter *.cpp).FullName -o $fileNameWithoutExt -lraylib -lopengl32 -lgdi32 -lwinmm -lws2_32 && .\\$fileNameWithoutExt"
+}
+}

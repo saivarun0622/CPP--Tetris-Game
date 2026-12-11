@@ -260,10 +260,9 @@ void GAME::UpdateScore(int rowsCompleted, int MoveDownPoints)
     case 2:
         score+=300;
         break;
-    case 3:
-        score+=450;
-        break;
     default:
+        if(rowsCompleted>=3)
+            score+=450;
         break;
     }
     score+=MoveDownPoints;
